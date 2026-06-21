@@ -2,7 +2,7 @@
 
 **For Code Snippets, Comment what you need**
 
-This is a Boilerplate project for using Express with Typescript using Typegoose for ORM for MongoDB connection
+This is ReadMe for Private Boilerplate project for using Express with Typescript using Typegoose for ORM for MongoDB connection
 
 Created By Faizan Zaheer
 
