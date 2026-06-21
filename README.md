@@ -1,6 +1,6 @@
 # Express-Typegoose-Boilerplate
 
-FOr Code Snippets, Comment what you need
+**For Code Snippets, Comment what you need**
 
 This is a Boilerplate project for using Express with Typescript using Typegoose for ORM for MongoDB connection
 
