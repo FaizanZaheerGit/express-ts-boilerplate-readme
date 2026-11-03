@@ -20,6 +20,8 @@ This Project contains the following: -
 10. Swagger API documentation
 11. Optimized Docker Build
 12. Graceful Shutdown
+13. Event based Architecture base using Kafka
+14. CQRS Pattern standard boilerplate implementation
 
 
 Before running the main project make sure that queue processors are running using :-
